@@ -38,9 +38,9 @@ Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36-dtbo-gpios.deb
 Size: 1542
-MD5sum: 647283be32f2c286b8bd50ccfd55bc1f
-SHA1: 72ab8ed9badc093e5bd2fe73f93474cae020a227
-SHA256: 66f7c695ac9b1261dea4d75bd94a498c570117f0a96120c4500362acf3a7059b
+MD5sum: b8af28db494cb917368ecc757e99da35
+SHA1: 17a6979214f9871bf01f6ddae414a5fe83840342
+SHA256: 21cc44fa3a25253e8d9a567c2b1edccca1e10e74c7e89ecd47484df426dd407b
 Section: sr36-system
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
