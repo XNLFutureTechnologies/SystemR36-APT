@@ -284,6 +284,22 @@ Homepage: http://www.teamxnl.com/SystemR36
 Description: The SystemR36 Login System
 Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
 
+Package: sr36-sr36streamserver
+Version: 1.0.0
+Architecture: arm64
+Protected: yes
+Origin: XNL Future Technologies
+Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
+Filename: pool/main/sr36-sr36streamserver.deb
+Size: 17650
+MD5sum: 74a3c8ee23031ae4e092b5ec33ca8729
+SHA1: 2e07d82efd17fc78be7c5573ec6c5d63a474f21a
+SHA256: cc94f166651520aa14278e2b6257f65d8717417eb4d062335cb45da920024789
+Section: sr36-system
+Priority: optional
+Homepage: http://www.teamxnl.com/SystemR36
+Description: SystemR36 Video Stream Server
+
 Package: sr36-sr36taskman
 Version: 1.0.0
 Architecture: arm64
