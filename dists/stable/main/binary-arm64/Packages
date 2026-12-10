@@ -291,10 +291,10 @@ Protected: yes
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36-sr36streamserver.deb
-Size: 17650
-MD5sum: 74a3c8ee23031ae4e092b5ec33ca8729
-SHA1: 2e07d82efd17fc78be7c5573ec6c5d63a474f21a
-SHA256: cc94f166651520aa14278e2b6257f65d8717417eb4d062335cb45da920024789
+Size: 19888
+MD5sum: b6da018eed769ed184ba6501d6681151
+SHA1: fb64c0482c42e8cfad2b4c3ba6890c1e160962b6
+SHA256: 4ded75786323519df00459780a3015a2094344283ef3cd18ecfb2481af11c22e
 Section: sr36-system
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
