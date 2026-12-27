@@ -202,6 +202,22 @@ Homepage: http://www.teamxnl.com/SystemR36
 Description: The SystemR36 RetroArch ARM 32Bit
 Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
 
+Package: sr36-rockchip-mpp
+Version: 1.1.0
+Architecture: arm64
+Protected: yes
+Origin: XNL Future Technologies
+Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
+Filename: pool/main/sr36-rockchip-mpp.deb
+Size: 2035494
+MD5sum: ebe31c99b4c2ba8cc88a8c8033326f2f
+SHA1: 325c50281817d56d74624828f2ec01722828d329
+SHA256: 9e5acbbae0651b26cd94aa7a696f405108c1798af55ea8c2fddba52642d2d149
+Section: sr36-system
+Priority: optional
+Homepage: http://www.teamxnl.com/SystemR36
+Description: The SystemR36 Video Decoder Library (RockChip MPP), lets programs decode videos with the video chip instead of the processor
+
 Package: sr36-sdcard2-baselayout
 Version: 1.0.1
 Architecture: arm64
