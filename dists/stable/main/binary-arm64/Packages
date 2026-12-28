@@ -124,10 +124,10 @@ Protected: yes
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36-exfat.deb
-Size: 51502
-MD5sum: c0ffc0f02f86a24072933c75069f4a40
-SHA1: 1c6b6a07fdba3b571aaf8ff21f419bf2a94ced95
-SHA256: 60f826b936c71565665d3c82a6202badc21f9a8514ea1aab986b19b22442753c
+Size: 51656
+MD5sum: 03f4179726d889e64a5a23d563cc7067
+SHA1: 099e770fb46d0c5552d566719eb9d0e31e9897dd
+SHA256: c3bd90d423f8129d04423ce943e5d5e927a0063f95e9d41e2eaae6896fe33197
 Section: sr36-system
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
