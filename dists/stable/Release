@@ -5,7 +5,7 @@ Codename: stable
 Architectures: arm64
 Components: main
 Description: The main update repository for SystemR36 (arm64)
-Date: Sun, 27 Dec 2026 23:17:15 +0000
+Date: Mon, 28 Dec 2026 00:43:47 +0000
 SHA256:
- 3380bb73062b1cf1eaf4e0ae7d45138ea019b00881dc3875b17d8e94ae5ee003 27423 main/binary-arm64/Packages
- 4ae4f71d14f05470212db8c8e9b15413355432854230957663418ba15eca5e2c 6115 main/binary-arm64/Packages.gz
+ 4f4ab67c1d0c009bcae0a5b6574deed9ba4bc5b07260d9ff2fbf4433981eb971 32249 main/binary-arm64/Packages
+ d5c753bcc9fb2dfc4806f5797964f1fe8917c7dbb89ef29da60b1f593485f079 7599 main/binary-arm64/Packages.gz

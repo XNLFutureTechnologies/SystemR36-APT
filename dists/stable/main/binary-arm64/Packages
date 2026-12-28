@@ -587,6 +587,125 @@ Homepage: http://www.teamxnl.com/SystemR36
 Description: The Optional SystemR36 WinXP Retro Themed Plymouth (bootscreen). TIP: You can preview and activate new Plymouth screens via the SystemR36 Configuration Panel
 Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
 
+Package: sr36g-android-supertux
+Version: 0.7.0.1
+Architecture: arm64
+Protected: no
+Origin: XNL Future Technologies
+Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
+Installed-Size: 288818
+Depends: sr36-sr36droid
+Filename: pool/main/sr36g-android-supertux.deb
+Size: 28124
+MD5sum: b223c3f3c28d6f9595b6ea064b9ccfa7
+SHA1: 7aedbdf2de826465da9186705f4f81af18f223d7
+SHA256: 2b4243bf5d6132b2311203ce8b9f629a0b04a84268791776ef935f95d3d00bae
+Section: sr36-games
+Priority: optional
+Homepage: http://www.teamxnl.com/SystemR36
+Description: Classic 2D platform game with Tux the penguin (Android)
+ Run, jump and slide through the snow with Tux the penguin and save his Penny!
+ A classic 2D platform game with lots of levels.
+ .
+ Made by the SuperTux team - https://www.supertux.org
+ Licence: GPL 3 or later, pictures and music also Creative Commons.
+ See LICENSE.txt, CREDITS.txt, AUTHORS.txt and the folder licenses.
+ .
+ Controls:
+   Left stick / d-pad   walk, duck, and move through the menu
+   A                    jump, choose in the menu
+   X                    action (run, throw), island map
+   B                    back in the menu
+   START                pause
+ .
+ Playing with buttons and don't want the touch buttons on the screen? In the game go to
+ Options > Controls and switch "Show Touch Controls" off.
+ .
+ This game is open-source, its source code can be found here:
+ https://github.com/XNLFutureTechnologies/SystemR36-APT/releases/download/Android/supertux-0.7.0.1-source.tar
+Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
+
+Package: sr36g-android-supertuxkart
+Version: 1.4
+Architecture: arm64
+Protected: no
+Origin: XNL Future Technologies
+Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
+Installed-Size: 161449
+Depends: sr36-sr36droid
+Filename: pool/main/sr36g-android-supertuxkart.deb
+Size: 51238
+MD5sum: 7f234560f1e199e393ac30f115b32294
+SHA1: f5efd0d730bc54100f8e943f657ea40ccaf39b00
+SHA256: 12927dca814c531b0ae26631aaab18521fc669eb4f04aae824572bf8bfa1c8d7
+Section: sr36-games
+Priority: optional
+Homepage: http://www.teamxnl.com/SystemR36
+Description: 3D kart racing with Tux and his friends (Android)
+ Race with Tux and his friends! A free 3D kart racer with lots of karts and
+ tracks, items to throw, grand prix, time trials, battles and soccer.
+ Play alone against the computer or online against others.
+ .
+ The first start gets extra tracks and better pictures from the internet
+ (about 850 MB on the card).
+ .
+ Made by the SuperTuxKart team - https://supertuxkart.net
+ Licence: GPL 3 or later, pictures and music mostly Creative Commons.
+ See LICENSE.txt, CREDITS.txt and the folder licenses.
+ .
+ Controls:
+   Left stick / d-pad   steer, and move through the menu
+   R1 or Y              accelerate
+   L1 or X              brake, reverse
+   A                    look back, choose in the menu
+   B                    fire, back in the menu
+   L2                   nitro
+   R2                   drift
+   START                pause
+   Right stick          the mouse, R3 clicks
+ .
+ Playing with buttons and don't want the big steering wheel on the screen? In the settings
+ of the controls, choose the touch device and switch "Device enabled" off.
+ .
+ This game is open-source, its source code can be found here:
+ https://github.com/XNLFutureTechnologies/SystemR36-APT/releases/download/Android/supertuxkart-1.4-source.tar
+Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
+
+Package: sr36g-android-tuxrider
+Version: 1.5.0
+Architecture: arm64
+Protected: no
+Origin: XNL Future Technologies
+Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
+Installed-Size: 9685
+Depends: sr36-sr36droid
+Filename: pool/main/sr36g-android-tuxrider.deb
+Size: 9817180
+MD5sum: 85f868fd22684c7c8c837435b83f9762
+SHA1: 62395aeef582ce9efbce154ee68877f2037adee1
+SHA256: b504d86e2fc699fa9d718c6ace39035c4e72c51f96781f13bfb319b450ad0a1c
+Section: sr36-games
+Priority: optional
+Homepage: http://www.teamxnl.com/SystemR36
+Description: Slide down the snowy mountain with Tux the penguin (Android)
+ Slide down the snowy mountain with Tux the penguin! Steer around the trees,
+ catch as many fish as you can and be down before the time is up.
+ Based on the classic Tux Racer.
+ .
+ Made for Android by drodin - https://github.com/drodin/TuxRider
+ Licence: GPL 2 or later. See LICENSE.txt and CREDITS.txt.
+ .
+ Controls:
+   Left stick / d-pad   steer
+   A                    jump (hold it longer for a higher jump), click in the menu
+   X                    other camera
+   B                    back, stops the race
+   Right stick          the mouse, for the menu
+ .
+ This game is open-source, its source code can be found here:
+ https://github.com/XNLFutureTechnologies/SystemR36-APT/releases/download/Android/tuxrider-1.5.0-source.tar
+Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
+
 Package: sr36t-xnl-arcade-amber
 Version: 1.0.0
 Architecture: arm64
