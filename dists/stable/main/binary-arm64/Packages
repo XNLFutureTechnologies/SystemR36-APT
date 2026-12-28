@@ -94,10 +94,10 @@ Protected: yes
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36-emulationstation-config.deb
-Size: 10320
-MD5sum: 91e942d5765dd8c44e307e4fd0d939a4
-SHA1: 2f277c78a1d60be7dd8deed76c9f68845c3c48b0
-SHA256: a38d920f469b22f2a7093160cb09e58f503ab4c2fa6819ed73bda2d79162ee4c
+Size: 10672
+MD5sum: 7917d344bc85121bd8c091a71c671b10
+SHA1: 44ea58d72f7c040c1fe6e50eaf3a75e60698ea48
+SHA256: 041c0ded2b69f771d8af672694f4e7317e42a6898fb219c69831b5643770b0a6
 Section: sr36-system
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -203,20 +203,20 @@ Description: The Package Manager, Updater and Appstore of SystemR36
 Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
 
 Package: sr36-pmjs
-Version: 2026.10.20
+Version: 2026.10.24
 Architecture: arm64
 Protected: yes
 Origin: XNL Future Technologies
 Maintainer: bbbreaddd <pmjs-maintainerproxy@teamxnl.com>
 Filename: pool/main/sr36-pmjs.deb
-Size: 38318622
-MD5sum: c7341fbfb3302eb0afee373779273f45
-SHA1: ec4336bb6238da2a2410d60c86adf9653571b870
-SHA256: 14289389f4a00542e6d8f4af37e32dbe318d566f506d9c58d4a6eb1e5bc58f8c
+Size: 39334728
+MD5sum: 1d37cbf4fb5f5d2f117833a2d1cd5d17
+SHA1: 2037b1204483be67dfe8e23f198a043ea3c272a6
+SHA256: 983deabcdddf06ad343950f01b01d42353e219b0b0d23b35c73f839a1d3bf756
 Section: sr36-system
 Priority: optional
 Homepage: https://github.com/bbbreaddd/pmjs
-Description: The SystemR36 RPG Maker MV/MZ engine calles pmjs by bbbreaddd
+Description: The SystemR36 RPG Maker MV/MZ engine called pmjs by bbbreaddd
 Loftpreview: https://systemr36-updates.teamxnl.com/LoftPreview/
 
 Package: sr36-retroarch
@@ -764,10 +764,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-amber.deb
-Size: 5748180
-MD5sum: 4d79c1fe55a636e8217a660b12ddf769
-SHA1: a30102f955f4ecaa2a13e5dd971175e1b826f482
-SHA256: 5acfdff83965ba63214833b916f2da43378c80f2bb7e5c987b4da039ac6588e2
+Size: 5748410
+MD5sum: 01a40e056fb5af75de3372f77174860c
+SHA1: 51fd35c32d9704a7ec752f500a022bdab3342213
+SHA256: fb5a67b5e211e6ae88ae9b9a866898903677e0d3022be03141397dd54aec417b
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -781,10 +781,10 @@ Protected: yes
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-blue.deb
-Size: 5752096
-MD5sum: 83f04febbbd64aee7f32cea4b62ee8f1
-SHA1: 535ac22ca23546035369edb50b31fb066ad9d506
-SHA256: 5cfa0e6d5b16fda28ca9fa09f22d36c7a40bd70f262587d7647a7a4cc5d35ed1
+Size: 5752326
+MD5sum: 886c742b6ca27636521c1a6c1d07b71b
+SHA1: 014fc63c9b8c8303c3f02d58ba4d665ea3e414d4
+SHA256: 3bdb8bac0d2ed6e87ecb69dc3d19ed42c2b4ac184516c999dfb6694951de2316
 Section: sr36-system
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -798,10 +798,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-dark.deb
-Size: 5739238
-MD5sum: 82fc635f95005c62f009c1a8e8976dd3
-SHA1: 582e26eb2bc274ba9b326855ef035587a557959b
-SHA256: 24b76b2e6eaadd97328dc5213fb0cba91088a1894c359e58c96845a1c0507426
+Size: 5739472
+MD5sum: e6fe70a2792976dfc86dd5cf653e92a4
+SHA1: 69ac687eda1c6dab2f09cb3e4d1cb130445a170b
+SHA256: c86f42030ba07ab911ab99657b7ef94a4be5bda2a5276a468827b072a788380f
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -815,10 +815,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-green.deb
-Size: 5747956
-MD5sum: dc8931de7dbbca14209b5f05ddb9fb4c
-SHA1: 0020a3899b4ae0f43ecf4e9e45044225e9a9f25b
-SHA256: 8a09af5718faad5535af7f0f1af527a3126e8a105008a51ffe8a2c530f810a47
+Size: 5748196
+MD5sum: 0f159e9abf507a05ff2cbd0afe15a2c9
+SHA1: 8d2611c38c0b8c4fef064ecf54b89f66f56875b5
+SHA256: 61697283446b8d4ded1fc33b8d6f991fb6cbd8ca3697f4fa665b80b7919afba2
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -832,10 +832,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-pink.deb
-Size: 5741014
-MD5sum: 4df2a0f646c3f16807b5938f719b1e9d
-SHA1: 03297bf54430e60830916708a5c0ecc3c9e6d977
-SHA256: 7a08e9a3d66d7f29e28109e26a9d1b1a61b298adf7f3635c35c97439cfe5e951
+Size: 5741250
+MD5sum: e6f147492dfc938761c846207aed7f66
+SHA1: 6c89b461a32d6ebf9917c5f62bb480a8779d09f5
+SHA256: dc0209ae429ac8ab068b115dd3870b1ca40e6fe9cc9f9bd403e2a21babc3a907
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -849,10 +849,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-red.deb
-Size: 5744348
-MD5sum: 4425c209646e7c0fc10af1b4b5a62005
-SHA1: 8fb5c1afaa7e549f3007da44012e219db3db3e62
-SHA256: 8ecd79d259107afb49e3763d3c90f75d6a8d5a32cc92f5f86098f50f89638c4c
+Size: 5744586
+MD5sum: 30a2c47d4257f3dbac63e86b264e6808
+SHA1: 3ac937c9302af3e4911b43aa74ad2fdbc070b32c
+SHA256: 661f550a9806cb5c67e30fcbca207dd3190bb76e1132663a1ef190325718bb43
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -866,10 +866,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-arcade-xmas.deb
-Size: 5706548
-MD5sum: f60e7fa471b99a3a08f3ca0d10e1c080
-SHA1: e06148701877a8d6eddfec0f685a0a4f2b98b2b8
-SHA256: e79c5397d9896364afa81e47c28eacd90c9e12a3760e770520a8bead09c9c718
+Size: 5706788
+MD5sum: 64c551608ecfd6404d5a41e595814d2f
+SHA1: eab6480e5ac7437ca7c1d0fb5433fb1d4740fa53
+SHA256: 5fd77eadef189c3ce5037b172423c42e45c27f57120155831253afbcb2dd79cd
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
@@ -883,10 +883,10 @@ Protected: no
 Origin: XNL Future Technologies
 Maintainer: XNL Future Technologies <systemr36@teamxnl.com>
 Filename: pool/main/sr36t-xnl-sr36-blue.deb
-Size: 5709814
-MD5sum: e286b67dca025360088cafbc43a363f9
-SHA1: f837442dc32be8aa49caccc747498963f9115fe5
-SHA256: 30fdbcb261f700fba565b7cc944efb9476545c434593d4dc47d5fd464767ffe3
+Size: 5710044
+MD5sum: 944424c5dea78a695b0cd67ca13c93a0
+SHA1: ccfc63c3a2d0fc05a251c3fac4ee8a5c0eb0ae0f
+SHA256: bf59e618b22930a7efe91a11dcc4b57523e13a26b7cc8ca57a827f5b095b8e92
 Section: sr36-es-themes
 Priority: optional
 Homepage: http://www.teamxnl.com/SystemR36
